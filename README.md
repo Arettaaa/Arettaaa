@@ -19,5 +19,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arettaaa&show_icons=true&hide_border=true&hide_title=true&hide_rank=true&hide=stars,issues,prs&include_all_commits=false" height="120" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arettaaa&hide_border=true" height="140" />
 </p>
